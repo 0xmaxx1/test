@@ -1,0 +1,104 @@
+<div class="w-full slelectAccount min-h-[calc(100vh-80px)] flex items-center justify-center">
+  <!-- Main Content -->
+  <section class="w-full">
+    <div
+      class="max-w-[1400px] p-8 sm:p-12 bg-white rounded-2xl mx-auto px-6 grid lg:grid-cols-2 gap-9 md:gap-12 items-center"
+    >
+      <!-- Left Slider Section -->
+      <!-- Left Slider Section -->
+      <div
+        class="relative rounded-2xl overflow-hidden w-full h-[21.875rem] sm:[25rem] md:h-[31.25rem] lg:h-[40.625rem] after:content-[''] after:absolute after:inset-0 after:bg-gradient-to-b after:from-black/0 after:to-indigo-900/70 after:z-10"
+      >
+        <!-- IMAGE -->
+        <img src="/images/Luxury_Villa.png" class="w-full h-full object-cover z-0" />
+
+        <!-- CONTENT -->
+        <div class="absolute inset-0 p-10 flex flex-col justify-end space-y-4 z-20">
+          <h2 class="text-2xl sm:text-3xl font-bold text-amber-300">
+            Bid Fast, Build Smart, Save Big
+          </h2>
+
+          <p class="text-white text-[0.875rem] sm:text-xl sm:leading-relaxed">
+            A smart GCC bidding platform where real-time supplier competition delivers lower prices,
+            higher quality, and faster, smarter decisions. You get the best deal—every time.
+          </p>
+
+          <div class="flex gap-2 mt-4">
+            <div class="w-2 h-2 bg-white/50 rounded"></div>
+            <div class="w-2 h-2 bg-white/50 rounded"></div>
+            <div class="w-2 h-2 bg-white/50 rounded"></div>
+            <div class="w-8 h-2 bg-amber-300 rounded"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right content -->
+      <div class="space-y-6">
+        <h1 class="text-3xl sm:text-4xl font-semibold text-gray-900">Select account type</h1>
+
+        <p class="text-gray-500 text-xs sm:text-base">
+          Choose the type of account you want to create. You can always update this later.
+        </p>
+
+        <!-- Visitor Option -->
+        <div
+          class="border p-3 border-[#E5E7EA] rounded-xl sm:p-6 flex gap-5 hover:shadow transition cursor-pointer"
+        >
+          <div class="w-14 h-14 bg-slate-50 rounded-xl flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none">
+              <path
+                d="M22.1666 24.5V22.1667C22.1666 20.929 21.6749 19.742 20.7998 18.8668C19.9246 17.9917 18.7376 17.5 17.4999 17.5H10.4999C9.26224 17.5 8.07526 17.9917 7.20009 18.8668C6.32492 19.742 5.83325 20.929 5.83325 22.1667V24.5"
+                stroke="#4E61F6"
+                stroke-width="2.3"
+              />
+              <path
+                d="M13.9999 12.8333C16.5772 12.8333 18.6666 10.744 18.6666 8.16667C18.6666 5.58934 16.5772 3.5 13.9999 3.5C11.4226 3.5 9.33325 5.58934 9.33325 8.16667C9.33325 10.744 11.4226 12.8333 13.9999 12.8333Z"
+                stroke="#4E61F6"
+                stroke-width="2.3"
+              />
+            </svg>
+          </div>
+
+          <div>
+            <h3 class="text-base sm:text-xl font-medium">Visitor / Individual</h3>
+            <p class="text-gray-500 text-xs sm:text-base">
+              For personal use and individual bidders
+            </p>
+          </div>
+        </div>
+
+        <!-- Organization Option -->
+        <div
+          class="border p-3 border-[#E5E7EA] rounded-xl sm:p-6 flex gap-5 hover:shadow transition cursor-pointer"
+        >
+          <div class="w-14 h-14 bg-slate-50 rounded-xl flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none">
+              <path
+                d="M7 25.6666V4.66665C7 4.04781 7.24583 3.45432 7.68342 3.01673C8.121 2.57915 8.71449 2.33331 9.33333 2.33331H18.6667C19.2855 2.33331 19.879 2.57915 20.3166 3.01673C20.7542 3.45432 21 4.04781 21 4.66665V25.6666H7Z"
+                stroke="#4E61F6"
+                stroke-width="2.3"
+              />
+              <path
+                d="M6.99992 14H4.66659C4.04775 14 3.45425 14.2458 3.01667 14.6834C2.57908 15.121 2.33325 15.7145 2.33325 16.3333V23.3333C2.33325 23.9522 2.57908 24.5457 3.01667 24.9832C3.45425 25.4208 4.04775 25.6667 4.66659 25.6667H6.99992"
+                stroke="#4E61F6"
+                stroke-width="2.3"
+              />
+            </svg>
+          </div>
+
+          <div>
+            <h3 class="text-base sm:text-xl font-medium">Organization / Company</h3>
+            <p class="text-gray-500 text-xs sm:text-base">
+              For businesses, companies, and organizations
+            </p>
+          </div>
+        </div>
+
+        <div class="flex gap-2 text-base">
+          <span>Already have an account?</span>
+          <a class="text-[#164DDB] underline font-inter" href="#">Log in</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
